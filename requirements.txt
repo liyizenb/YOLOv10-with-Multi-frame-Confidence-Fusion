@@ -1,0 +1,23 @@
+# 数值计算与统计
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+
+# 识别框架（YOLOv10/ultralytics 官方框架通过依赖声明引用，不随本仓库整包分发）
+ultralytics
+
+# 单帧分类器
+torch
+torchvision
+timm
+pillow
+
+# 标注工具 GUI（03_annotation/label.py）
+PySide6
+
+# 检测程序与数据处理
+opencv-python

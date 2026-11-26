@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 数据与媒体（未发表素材，不进仓库）
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.zip
+*.cache
+!04_statistics/mcnemar_table.png
+!04_statistics/mcnemar_table.pdf
+!05_reproduction/figures/**/*.png
+data/
+cornn/
+VOC*/
+record/
+images/
+runs/
+
+# 权重以外的模型产物
+*.pth
+!01_recognition/weights/corn_root_classifier.pth
+
+# 训练与运行输出
+labels.csv
+return/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

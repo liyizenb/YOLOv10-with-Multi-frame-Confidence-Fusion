@@ -1,0 +1,18 @@
+﻿file,md5,bytes,lines,description
+annotation/annotator1/type1_corrected_labels.csv,f695fcf7727b695c6e558e16697b118b,1565,78,泛化实验人工纠错标注（标注员1）
+annotation/annotator1/type1_fresh_labels.csv,ab5f7154b1f505fffd79cffc05f1e8d7,1165,78,泛化实验人工独立标注（标注员1）
+annotation/annotator1/type2_corrected_labels.csv,59284a98ad3a904d756b0dc114a41f50,2034,101,泛化实验人工纠错标注（标注员1）
+annotation/annotator1/type3_corrected_labels.csv,be2b6a2ab87616cda4091ee5a5764384,2693,132,泛化实验人工纠错标注（标注员1）
+annotation/annotator2/type1_corrected_labels.csv,03b29483412a3971aa7b105bf3b8a5ff,1565,78,泛化实验人工纠错标注（标注员2）
+annotation/annotator2/type1_fresh_labels.csv,21fa3af9bb0cd928cf18148b4ad43fe0,1165,78,泛化实验人工独立标注（标注员2）
+annotation/annotator2/type2_corrected_labels.csv,dc18cd3bd64c23117ecfdf7e843c6b53,2034,101,泛化实验人工纠错标注（标注员2）
+annotation/annotator2/type2_fresh_labels.csv,df29ba9f799d1824bc3578f2b92152c1,1519,101,泛化实验人工独立标注（标注员2）
+annotation/annotator2/type3_corrected_labels.csv,d55d1dd45bdc198d1aa6cdf76da165bc,2693,132,泛化实验人工纠错标注（标注员2）
+annotation/annotator2/type3_fresh_labels.csv,b9815ea8056a0a74904b3d54700955e5,2023,132,泛化实验人工独立标注（标注员2）
+dcs_predictions.csv,f603d6e43080a9e05fd4dde323d75818,149261,2142,DCS 消融策略植株级预测（2142 株），对应论文 kappa=0.34
+generalization_type1_predictions.csv,5cc48690a5cb4b43fa020dd5f9181e0e,5584,78,泛化实验机器预测（78 株，对应论文 Type 2 行）
+generalization_type2_predictions.csv,56eb291345c9bb35c945a66837b3b4e6,7324,101,泛化实验机器预测（101 株）
+generalization_type3_predictions.csv,6a8f59be4c062a16433a7f0baf262465,9489,132,泛化实验机器预测（132 株，对应论文 Type 1 行）
+ground_truth_annotator1.csv,71a7047e2c35c0f3ef5a9e04b2bc3681,28960,2142,2142 株人工真值层级（标注员1），论文混淆矩阵/McNemar 真值侧
+ground_truth_annotator2.csv,66aa9c22d180f4045543d03a5ed22ced,28960,2142,2142 株人工真值层级（标注员2）
+oamf_predictions.csv,188f128e14ddf94b2905887239b1122a,148002,2142,OAMF 融合策略植株级预测（2142 株），对应论文 kappa=0.64
